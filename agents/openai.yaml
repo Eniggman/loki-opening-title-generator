@@ -1,0 +1,4 @@
+interface:
+  display_name: "Loki Opening Title Generator (Dual-Engine)"
+  short_description: "Заставки в стиле «Локи»: шаблоны ChatGPT Astra 6.3 High и Gemini Neon High"
+  default_prompt: "Распакуй $loki-opening-title-generator, покажи шаблоны (ChatGPT Astra 6.3 и Gemini Neon) и сделай заставку с моим названием."
